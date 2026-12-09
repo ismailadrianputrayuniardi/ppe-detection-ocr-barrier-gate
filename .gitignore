@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local databases & captured evidence (keep private)
+*.db
+bukti_foto/
+bukti_visual_ocr/
+dataset_uji*/
+
+# PlatformIO & OS
+firmware/.pio/
+.DS_Store
+.vscode/
